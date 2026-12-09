@@ -1,20 +1,20 @@
 {
-  "name": "intuit_oauth",
-  "package": "intuit-oauth",
-  "version": "1.0.0",
-  "title": "مكتبة intuit_oauth — مكتبة intuitlib للغة APL للغة APL",
-  "description": "مكتبة intuitlib للغة APL. كلمات عربية للغة APL تلف حزمة intuitlib.",
-  "entry": "intuit_oauth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "intuit-oauth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "intuit_oauth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-intuit_oauth"
+ "name": "intuit_oauth",
+ "package": "intuit-oauth",
+ "version": "1.0.0",
+ "title": "مكتبة intuit_oauth للغة APL",
+ "description": "مكتبة intuitlib للغة APL. كلمات عربية للغة APL تلف حزمة intuitlib.",
+ "entry": "intuit_oauth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "intuit-oauth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "intuit_oauth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-intuit_oauth"
 }
