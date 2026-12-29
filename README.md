@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة intuit_oauth للغة APL
 
 مكتبة intuitlib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `intuitlib`.
